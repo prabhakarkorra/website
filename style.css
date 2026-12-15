@@ -458,18 +458,37 @@ nav {
 .contact-value a:hover { color: var(--accent-text); text-decoration: underline; }
 
 footer {
-    text-align: center;
-    padding: 2.5rem 1.5rem 0 1.5rem;
+    background: var(--bg2);
+    border-top: 1px solid var(--border);
+    padding: 1.5rem 0;
     color: var(--muted);
-    font-size: 0.88rem;
+    font-size: 0.82rem;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem 1.5rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.footer-brand {
+    text-align: left;
+    line-height: 1.45;
+}
+
+.footer-brand strong {
+    color: var(--text);
+    font-size: 0.92rem;
 }
 
 .footer-links {
     display: flex;
-    justify-content: center;
     flex-wrap: wrap;
-    gap: 0.75rem 1.25rem;
-    margin: 0.75rem 0;
+    gap: 0.5rem 1.15rem;
 }
 
 .footer-links a,
@@ -487,11 +506,15 @@ footer {
     text-decoration: underline;
 }
 
-.footer-disclaimer {
-    max-width: 720px;
-    margin: 0.5rem auto 0 auto;
-    font-size: 0.78rem;
-    color: var(--muted);
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+    padding-top: 0.85rem;
+    font-size: 0.76rem;
+    text-align: left;
 }
 
 /* DPDP Cookie / Analytics Consent Banner */
